@@ -125,6 +125,8 @@
 
 .postnote-note {
   background: #fff;
+  color: var(--ink);
+  -webkit-text-fill-color: currentColor;
   border-radius: 22px;
   box-shadow: 0 1px 0 rgba(15, 20, 25, 0.04), 0 10px 30px rgba(32, 54, 82, 0.10);
   overflow: hidden;
